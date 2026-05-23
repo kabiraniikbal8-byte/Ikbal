@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ઇકબાલ કબીરાણી - Profile</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#111827;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(to right,#0f172a,#1e293b);
+}
+
+.hero-content img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid #38bdf8;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+.hero h3{
+    font-size:25px;
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    line-height:30px;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* ABOUT */
+
+.about{
+    padding:80px 10%;
+    background:#111827;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+    color:#38bdf8;
+}
+
+.about-box{
+    display:flex;
+    gap:50px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.about-box img{
+    width:350px;
+    border-radius:20px;
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-text p{
+    line-height:35px;
+    font-size:18px;
+}
+
+/* SKILLS */
+
+.skills{
+    padding:80px 10%;
+}
+
+.skill{
+    margin-bottom:30px;
+}
+
+.skill h3{
+    margin-bottom:10px;
+}
+
+.bar{
+    background:#1e293b;
+    height:15px;
+    border-radius:20px;
+}
+
+.fill{
+    height:15px;
+    border-radius:20px;
+    background:#38bdf8;
+}
+
+.html{width:90%;}
+.css{width:85%;}
+.js{width:70%;}
+.erp{width:95%;}
+
+/* SERVICES */
+
+.services{
+    padding:80px 10%;
+    background:#111827;
+}
+
+.service-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h2{
+    margin-bottom:20px;
+    color:#38bdf8;
+}
+
+/* CONTACT */
+
+.contact{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.contact form{
+    max-width:700px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:10px;
+    background:#1e293b;
+    color:white;
+}
+
+.contact button{
+    padding:15px 40px;
+    border:none;
+    border-radius:10px;
+    background:#38bdf8;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111827;
+    padding:20px;
+    text-align:center;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .about-box{
+        flex-direction:column;
+    }
+
+    .about-box img{
+        width:100%;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">ઇકબાલ કબીરાણી </div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <img src="mypic.jpg.jpeg" class="profile">
+
+        <h1>ઇકબાલ કબીરાણી </h1>
+
+        <h3>સામાજિક કાર્યકર્તા </h3>
+મારું Aim આવનાર સમયમાં કૌમના હાલત બદલવાનું, મારી કૌમની ખિદમત કરવાનું અને આવનારી પેઢીના બાળકોને ભવિષ્ય માટે
+તૈયાર બનાવવાનું છે.
+
+શિક્ષણ ક્ષેત્રે અમારા બાળકો આગળ વધે, સારી રીતે ભણે, સમજદાર બને અને સમાજમાં એક સારો મુકામ હાંસલ કરે તે માટે હું મારી તરફથી સંપૂર્ણ પ્રયત્ન કરવાનું ઇચ્છું છું.
+
+મારી કોશિશ એ રહેશે કે બાળકોને યોગ્ય માર્ગદર્શન, પ્રેરણા અને શિક્ષણ મળે જેથી તેઓ આવનારા સમયમાં પોતાની સાથે સાથે પોતાની કૌમ અને સમાજનું નામ પણ રોશન કરી શકે.
+
+સમાજની સેવા, શિક્ષણનો પ્રચાર અને યુવાનોને સાચી દિશા આપવી એ જ મારા જીવનનો મુખ્ય હેતુ છે.
+        <p>
+            
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h1 class="title">About Me</h1>
+
+    <div class="about-box">
+
+        <img src="mypic.jpg" alt="Profile Photo">
+
+        <div class="about-text">
+
+            <p>
+                મારું નામ ઇકબાલ કબીરાણી છે. હું ગુજરાતનો રહેવાસી છું અને હાલમાં B.A. Graduation કરી રહ્યો છું. મેં 10મું ધોરણ GSEB બોર્ડમાંથી પૂર્ણ કર્યું છે અને 12મું Arts પ્રવાહમાં GSHEB બોર્ડમાંથી પૂર્ણ કર્યું છે. શિક્ષણ સાથે સાથે મને સમાજ સેવા, વિદ્યાર્થીઓને માર્ગદર્શન આપવું અને નવી નવી માહિતી લોકો સુધી પહોંચાડવામાં ખાસ રસ છે.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section class="skills" id="skills">
+
+    <h1 class="title">My Skills</h1>
+
+    
+    <div class="skill">
+        <h3>Kids Supporter</h3>
+        <div class="bar">
+            <div class="fill css"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <h3>Self Motivated</h3>
+        <div class="bar">
+            <div class="fill css"></div>
+        </div>
+    </div>
+
+
+    <div class="skill">
+        <h3>Leadership</h3>
+        <div class="bar">
+            <div class="fill js"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <h3>Dedication</h3>
+        <div class="bar">
+            <div class="fill erp"></div>
+        </div>
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+    <h1 class="title">મારી સેવાઓ </h1>
+
+    <div class="service-box">
+
+        <div class="card">
+            <h2>ચાર્જિસ લીધા વગર મારા થી કરવા માં આવતી સેવાઓ </h2>
+            <p>
+                ન્યુ પાસપોર્ટ અરજી, ન્યુ પાન કાર્ડ બનાવી આપવા કોઈ પણ એકસ્ટ્રા ચાર્જિસ લીધા વગર અને કોઈ પણ પ્રકાર નો સપોર્ટ જોતો હોય જે મારા થી થાય શકે તે બિલકુલ ચાર્જિસ ફ્રી. 
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>નાઇટ ટ્યુશન ક્લાસીસ </h2>
+            <p>
+                નાઇટ ટ્યુશન ક્લાસીસ બાળકોને ગાઇડ કરવા લીડરશિપ જનરેટ કરવી, ડિસિપલીન શિખવાડવું વગેરે
+            </p>
+        </div>
+
+
+    </div>
+
+</section>
+
+<section class="banner-section">
+
+    
+
+    <img src="banner (3).jpeg" class="banner-img">
+
+</section>
+
+<section class="banner-section">
+
+    <img src="banner.jpg.jpeg" class="banner-img">
+
+    
+
+</section>
+
+<section class="banner-section">
+
+    <img src="banner (2).jpeg" class="banner-img">
+
+    
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h1 class="title">Contact Me</h1>
+
+    <form>
+
+        <input type="text" placeholder="Your Name">
+
+        <input type="email" placeholder="Your Email">
+
+        <textarea rows="6" placeholder="Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Ikbal Kabirani | All Rights Reserved
+    </p>
+
+</footer>
+
+</body>
+</html>
